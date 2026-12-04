@@ -1,20 +1,22 @@
-[gd_scene format=4 uid="uid://c6epqmycmywg1"]
+[gd_scene format=4 uid="uid://iy2u8nyi1k31"]
 
-[ext_resource type="Texture2D" uid="uid://dhc8tt8m2ogn8" path="res://assets/Terrain and Outside.png" id="1_ioo17"]
-[ext_resource type="Script" uid="uid://bd68nrvgovj1" path="res://world.gd" id="1_wse8f"]
-[ext_resource type="Texture2D" uid="uid://ecymgs4b5fem" path="res://assets/Outside Objects.png" id="2_wse8f"]
-[ext_resource type="Texture2D" uid="uid://by7q0fhkxhyjq" path="res://assets/Interior.png" id="3_ic0uy"]
-[ext_resource type="Texture2D" uid="uid://s7ckovsxeqws" path="res://assets/Interior 2.png" id="4_k3n1d"]
-[ext_resource type="Texture2D" uid="uid://deebtynumyjfp" path="res://assets/Exterior Tiles.png" id="5_2o6r5"]
-[ext_resource type="Texture2D" uid="uid://jsn8drtid8u6" path="res://sprite/knight.png" id="6_70uel"]
-[ext_resource type="Texture2D" uid="uid://be4fy542c54lx" path="res://sprite/mage.png" id="7_hiqwa"]
-[ext_resource type="Script" uid="uid://bcjsu7ppqo0q8" path="res://unit.gd" id="7_ic0uy"]
-[ext_resource type="Texture2D" uid="uid://cnn1yyp8wt1cp" path="res://sprite/archer.png" id="8_2u3nc"]
-[ext_resource type="Texture2D" uid="uid://cyhhjbgvvnhnb" path="res://sprite/rogue.png" id="9_udxuc"]
-[ext_resource type="Texture2D" uid="uid://bmtbeccamd6ke" path="res://sprite/slime.png" id="12_k3n1d"]
+[ext_resource type="Script" uid="uid://bd68nrvgovj1" path="res://world.gd" id="1_s77qv"]
+[ext_resource type="Texture2D" uid="uid://dhc8tt8m2ogn8" path="res://assets/Terrain and Outside.png" id="2_5hnhx"]
+[ext_resource type="Texture2D" uid="uid://ecymgs4b5fem" path="res://assets/Outside Objects.png" id="3_78pok"]
+[ext_resource type="Texture2D" uid="uid://by7q0fhkxhyjq" path="res://assets/Interior.png" id="4_lvfll"]
+[ext_resource type="Texture2D" uid="uid://s7ckovsxeqws" path="res://assets/Interior 2.png" id="5_jcnlr"]
+[ext_resource type="Texture2D" uid="uid://deebtynumyjfp" path="res://assets/Exterior Tiles.png" id="6_5kfcu"]
+[ext_resource type="Script" uid="uid://07etcb611ucv" path="res://range_overlay.gd" id="7_i558w"]
+[ext_resource type="Script" uid="uid://bcjsu7ppqo0q8" path="res://unit.gd" id="8_cuxq2"]
+[ext_resource type="Texture2D" uid="uid://jsn8drtid8u6" path="res://sprite/knight.png" id="9_wvr33"]
+[ext_resource type="Texture2D" uid="uid://be4fy542c54lx" path="res://sprite/mage.png" id="10_sgm4o"]
+[ext_resource type="Texture2D" uid="uid://cnn1yyp8wt1cp" path="res://sprite/archer.png" id="11_6r3eb"]
+[ext_resource type="Texture2D" uid="uid://cyhhjbgvvnhnb" path="res://sprite/rogue.png" id="12_2pufk"]
+[ext_resource type="Texture2D" uid="uid://bmtbeccamd6ke" path="res://sprite/slime.png" id="13_btc8u"]
+[ext_resource type="Script" uid="uid://dd3usaj2j6v0r" path="res://combat_overlay.gd" id="14_ikghu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6n0ny"]
-texture = ExtResource("1_ioo17")
+texture = ExtResource("2_5hnhx")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 1:0/0 = 0
@@ -978,7 +980,7 @@ texture_region_size = Vector2i(32, 32)
 31:31/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jxrcx"]
-texture = ExtResource("2_wse8f")
+texture = ExtResource("3_78pok")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 1:0/0 = 0
@@ -1916,7 +1918,7 @@ texture_region_size = Vector2i(32, 32)
 31:31/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o2ht0"]
-texture = ExtResource("3_ic0uy")
+texture = ExtResource("4_lvfll")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 1:0/0 = 0
@@ -2890,7 +2892,7 @@ texture_region_size = Vector2i(32, 32)
 29:31/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_arceh"]
-texture = ExtResource("4_k3n1d")
+texture = ExtResource("5_jcnlr")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 1:0/0 = 0
@@ -3726,7 +3728,7 @@ texture_region_size = Vector2i(32, 32)
 31:25/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_11mh6"]
-texture = ExtResource("5_2o6r5")
+texture = ExtResource("6_5kfcu")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
 1:0/0 = 0
@@ -4661,90 +4663,119 @@ size = Vector2(32, 32)
 size = Vector2(32, 32)
 
 [node name="World2D" type="Node2D" unique_id=1171995163]
-script = ExtResource("1_wse8f")
+script = ExtResource("1_s77qv")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=829576173]
 tile_map_data = PackedByteArray("AAAAAAAAAQABAAUAAAABAAAAAQABAAUAAAABAAEAAQABAAUAAAACAAEAAQACAAUAAAADAAEAAQACAAUAAAADAAIAAQACAAUAAAAEAAIAAQADAAUAAAACAAAAAQACAAUAAAADAAAAAQACAAUAAAAEAAAAAQADAAUAAAAHAAAAAQAFAAUAAAAIAAAAAQAFAAUAAAAJAAAAAQANAAkAAAAKAAAAAQANAAkAAAALAAAAAQAQAAkAAAAMAAAAAQANAAkAAAANAAAAAQANAAkAAAAOAAAAAQANAAkAAAAOAAEAAQANAAkAAAAOAAIAAQANAAkAAAAOAAMAAQANAAkAAAAOAAQAAQANAAkAAAAOAAUAAQANAAkAAAAOAAYAAQANAAkAAAAOAAcAAQANAAkAAAANAAcAAQANAAkAAAAMAAcAAQANAAkAAAALAAcAAQANAAkAAAAKAAcAAQANAAkAAAAJAAcAAQANAAkAAAAIAAcAAQANAAkAAAAHAAcAAQANAAkAAAAGAAcAAQACAAUAAAAFAAcAAQACAAUAAAAEAAcAAQACAAUAAAADAAcAAQACAAUAAAACAAcAAQACAAUAAAABAAcAAQACAAUAAAAAAAcAAQACAAUAAAAAAAYAAQADAAUAAAAAAAUAAQADAAUAAAAAAAQAAQACAAUAAAAAAAMAAQABAAUAAAAAAAIAAQABAAUAAAAAAAEAAQABAAUAAAABAAIAAQABAAUAAAABAAMAAQABAAUAAAABAAQAAQACAAUAAAABAAUAAQADAAUAAAABAAYAAQADAAUAAAACAAUAAQADAAUAAAACAAQAAQACAAUAAAACAAMAAQACAAUAAAACAAIAAQACAAUAAAACAAYAAQADAAUAAAADAAYAAQADAAUAAAADAAUAAQADAAUAAAADAAQAAQACAAUAAAAEAAQAAQADAAUAAAAEAAMAAQADAAUAAAAEAAEAAQADAAUAAAADAAMAAQACAAUAAAAEAAUAAQADAAUAAAAEAAYAAQADAAUAAAAFAAQAAQADAAUAAAAFAAMAAQADAAUAAAAFAAUAAQADAAUAAAAFAAYAAQADAAUAAAAGAAQAAQAFAAUAAAAGAAMAAQAFAAUAAAAGAAUAAQAFAAUAAAAGAAYAAQACAAUAAAAHAAQAAQAFAAUAAAAHAAMAAQAFAAUAAAAHAAIAAQAFAAUAAAAHAAEAAQAFAAUAAAAHAAUAAQAFAAUAAAAHAAYAAQANAAkAAAAIAAMAAQAFAAUAAAAIAAIAAQAFAAUAAAAIAAEAAQAFAAUAAAAIAAQAAQAFAAUAAAAIAAUAAQAFAAUAAAAIAAYAAQANAAkAAAAJAAQAAQANAAkAAAAJAAUAAQANAAkAAAAJAAYAAQAJAA4AAAAKAAUAAQAJAA4AAAALAAUAAQAJAA4AAAAMAAEAAQANAAkAAAALAAYAAQAJAA4AAAAMAAYAAQAJAA4AAAAKAAYAAQAJAA4AAAANAAIAAQANAAkAAAANAAMAAQANAAkAAAANAAQAAQAJAA4AAAANAAUAAQAJAA4AAAAMAAUAAQAJAA4AAAANAAYAAQANAAkAAAANAAEAAQANAAkAAAAKAAMAAQANAAkAAAALAAIAAQAQAAkAAAALAAMAAQAJAA4AAAAKAAQAAQANAAkAAAALAAQAAQAJAA4AAAAMAAIAAQANAAkAAAAMAAMAAQAJAA4AAAAMAAQAAQAJAA4AAAAJAAEAAQANAAkAAAAJAAMAAQANAAkAAAAKAAEAAQANAAkAAAALAAEAAQAQAAkAAAAKAAIAAQANAAkAAAAJAAIAAQANAAkAAAAGAAAAAQAFAAUAAAAGAAEAAQAFAAUAAAAGAAIAAQAFAAUAAAAFAAAAAQADAAUAAAAFAAEAAQADAAUAAAAFAAIAAQADAAUAAAA=")
 tile_set = SubResource("TileSet_orua6")
 
+[node name="RangeOverlay" type="Node2D" parent="." unique_id=1329450018]
+script = ExtResource("7_i558w")
+
 [node name="Units" type="Node2D" parent="." unique_id=1944434978]
 
 [node name="KnightPlayer" type="CharacterBody2D" parent="Units" unique_id=105759654]
 position = Vector2(202, 144)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Knight"
+atk = 5
+res = 2
+mov = 3
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/KnightPlayer" unique_id=1604656676]
-texture = ExtResource("6_70uel")
+texture = ExtResource("9_wvr33")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/KnightPlayer" unique_id=87156697]
 shape = SubResource("RectangleShape2D_orua6")
 
 [node name="MagePlayer" type="CharacterBody2D" parent="Units" unique_id=156170159]
 position = Vector2(144, 96)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Mage"
+is_magic = true
+max_hp = 15
+atk = 1
+mag = 4
+def = 0
+res = 3
+mov = 2
+rng = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/MagePlayer" unique_id=1131230014]
-texture = ExtResource("7_hiqwa")
+texture = ExtResource("10_sgm4o")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/MagePlayer" unique_id=757997985]
 shape = SubResource("RectangleShape2D_jpyye")
 
 [node name="ArcherPlayer" type="CharacterBody2D" parent="Units" unique_id=992594404]
 position = Vector2(205, 97)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Archer"
+max_hp = 15
+atk = 4
+def = 1
+res = 0
+mov = 3
+rng = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/ArcherPlayer" unique_id=1310960381]
-texture = ExtResource("8_2u3nc")
+texture = ExtResource("11_6r3eb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/ArcherPlayer" unique_id=296370527]
 shape = SubResource("RectangleShape2D_jpyye")
 
 [node name="RoguePlayer" type="CharacterBody2D" parent="Units" unique_id=1879054097]
 position = Vector2(190, 54)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Rogue"
+max_hp = 12
+def = 1
+res = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/RoguePlayer" unique_id=716728744]
-texture = ExtResource("9_udxuc")
+texture = ExtResource("12_2pufk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/RoguePlayer" unique_id=1648131452]
 shape = SubResource("RectangleShape2D_jpyye")
 
 [node name="EnemySlime1" type="CharacterBody2D" parent="Units" unique_id=1239561969]
 position = Vector2(289, 63)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Slime1"
 is_enemy = true
+max_hp = 15
+def = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime1" unique_id=1471435804]
-texture = ExtResource("12_k3n1d")
+texture = ExtResource("13_btc8u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime1" unique_id=190592288]
 shape = SubResource("RectangleShape2D_orua6")
 
 [node name="EnemySlime2" type="CharacterBody2D" parent="Units" unique_id=1274454710]
 position = Vector2(283, 108)
-script = ExtResource("7_ic0uy")
+script = ExtResource("8_cuxq2")
 unit_name = "Slime2"
 is_enemy = true
+max_hp = 15
+def = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime2" unique_id=60946108]
-texture = ExtResource("12_k3n1d")
+texture = ExtResource("13_btc8u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime2" unique_id=1963490999]
 shape = SubResource("RectangleShape2D_orua6")
 
 [node name="EnemySlime3" type="CharacterBody2D" parent="Units" unique_id=214795958]
-position = Vector2(345, 53)
-script = ExtResource("7_ic0uy")
+position = Vector2(287, 159)
+script = ExtResource("8_cuxq2")
 unit_name = "Slime3"
 is_enemy = true
+max_hp = 15
+def = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime3" unique_id=1364810489]
-texture = ExtResource("12_k3n1d")
+texture = ExtResource("13_btc8u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime3" unique_id=166093713]
 shape = SubResource("RectangleShape2D_orua6")
@@ -4756,6 +4787,7 @@ color = Color(1, 1, 0, 0.39215687)
 
 [node name="CombatOverlay" type="CanvasLayer" parent="." unique_id=1944120793]
 visible = false
+script = ExtResource("14_ikghu")
 
 [node name="Background" type="ColorRect" parent="CombatOverlay" unique_id=1286964980]
 anchors_preset = 15
@@ -4819,3 +4851,16 @@ offset_top = 170.0
 offset_right = 273.0
 offset_bottom = 196.0
 text = "Restart"
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=346921844]
+
+[node name="PhaseLabel" type="Label" parent="HUD" unique_id=509053236]
+offset_right = 46.956524
+offset_bottom = 27.0
+theme_override_constants/outline_size = 4
+
+[node name="UnitInfoLabel" type="Label" parent="HUD" unique_id=553038074]
+offset_top = 162.0
+offset_right = 74.78261
+offset_bottom = 205.0
+theme_override_constants/outline_size = 4

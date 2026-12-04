@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Where's the Demon King?"
-run/main_scene="uid://c6epqmycmywg1"
+run/main_scene="uid://b0wunid34wjhm"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
