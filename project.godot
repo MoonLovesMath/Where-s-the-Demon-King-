@@ -21,6 +21,10 @@ window/size/viewport_width=480
 window/size/viewport_height=270
 window/stretch/mode="canvas_items"
 
+[gui]
+
+theme/custom_font="uid://ccan1jcdipf1n"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

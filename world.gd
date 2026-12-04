@@ -92,8 +92,9 @@ func handle_confirm(cell: Vector2i):
 
 	if selected_unit and not selected_unit.has_moved and cell in range_overlay.move_cells:
 		is_busy = true
+		var path = range_overlay.get_grid_path(cell)
 		range_overlay.clear()
-		await move_unit(selected_unit, cell)
+		await move_unit_along_path(selected_unit, path)
 		selected_unit.has_moved = true
 		is_busy = false
 		
@@ -282,3 +283,10 @@ func show_game_over(message: String):
 	hud.visible = false
 	result_text.text = message
 	game_over_overlay.visible = true
+	
+func move_unit_along_path(unit: Unit, path: Array[Vector2i]):
+	for step in path:
+		var target_pos = tile_map.to_global(tile_map.map_to_local(step))
+		var tween = create_tween()
+		tween.tween_property(unit, "global_position", target_pos, 0.1)
+		await tween.finished

@@ -14,7 +14,9 @@
 [ext_resource type="Texture2D" uid="uid://cyhhjbgvvnhnb" path="res://sprite/rogue.png" id="12_ttn6t"]
 [ext_resource type="Texture2D" uid="uid://bmtbeccamd6ke" path="res://sprite/slime.png" id="13_ia5ws"]
 [ext_resource type="Texture2D" uid="uid://xdqbc4pbvc4p" path="res://sprite/goblin.png" id="14_be5co"]
+[ext_resource type="Script" uid="uid://c3hg7vj827op8" path="res://cursor.gd" id="15_65or1"]
 [ext_resource type="Script" uid="uid://dd3usaj2j6v0r" path="res://combat_overlay.gd" id="15_hycyb"]
+[ext_resource type="PackedScene" uid="uid://cqpgf6fcqaa7d" path="res://pause_menu.tscn" id="17_lhbbi"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6n0ny"]
 texture = ExtResource("2_lhbbi")
@@ -4803,6 +4805,7 @@ shape = SubResource("RectangleShape2D_orua6")
 offset_right = 32.0
 offset_bottom = 32.0
 color = Color(1, 1, 0, 0.39215687)
+script = ExtResource("15_65or1")
 
 [node name="CombatOverlay" type="CanvasLayer" parent="." unique_id=1944120793]
 visible = false
@@ -4879,7 +4882,9 @@ offset_bottom = 27.0
 theme_override_constants/outline_size = 4
 
 [node name="UnitInfoLabel" type="Label" parent="HUD" unique_id=553038074]
-offset_top = 162.0
+offset_top = 190.0
 offset_right = 74.78261
-offset_bottom = 205.0
+offset_bottom = 233.0
 theme_override_constants/outline_size = 4
+
+[node name="PauseMenu" parent="." unique_id=686087120 instance=ExtResource("17_lhbbi")]
