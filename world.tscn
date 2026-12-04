@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://bcjsu7ppqo0q8" path="res://unit.gd" id="7_ic0uy"]
 [ext_resource type="Texture2D" uid="uid://cnn1yyp8wt1cp" path="res://sprite/archer.png" id="8_2u3nc"]
 [ext_resource type="Texture2D" uid="uid://cyhhjbgvvnhnb" path="res://sprite/rogue.png" id="9_udxuc"]
+[ext_resource type="Texture2D" uid="uid://bmtbeccamd6ke" path="res://sprite/slime.png" id="12_k3n1d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6n0ny"]
 texture = ExtResource("1_ioo17")
@@ -4663,15 +4664,15 @@ size = Vector2(32, 32)
 script = ExtResource("1_wse8f")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=829576173]
-visible = false
-tile_map_data = PackedByteArray("AAAAAAAAAQABAAUAAAABAAAAAQABAAUAAAABAAEAAQABAAUAAAACAAEAAQACAAUAAAADAAEAAQACAAUAAAADAAIAAQACAAUAAAAEAAIAAQADAAUAAAACAAAAAQACAAUAAAADAAAAAQACAAUAAAAEAAAAAQADAAUAAAAFAAAAAQADAAUAAAAGAAAAAQAFAAUAAAAHAAAAAQAFAAUAAAAIAAAAAQAFAAUAAAAJAAAAAQANAAkAAAAKAAAAAQANAAkAAAALAAAAAQAQAAkAAAAMAAAAAQANAAkAAAANAAAAAQANAAkAAAAOAAAAAQANAAkAAAAOAAEAAQANAAkAAAAOAAIAAQANAAkAAAAOAAMAAQANAAkAAAAOAAQAAQANAAkAAAAOAAUAAQANAAkAAAAOAAYAAQANAAkAAAAOAAcAAQANAAkAAAANAAcAAQANAAkAAAAMAAcAAQANAAkAAAALAAcAAQANAAkAAAAKAAcAAQANAAkAAAAJAAcAAQANAAkAAAAIAAcAAQANAAkAAAAHAAcAAQANAAkAAAAGAAcAAQACAAUAAAAFAAcAAQACAAUAAAAEAAcAAQACAAUAAAADAAcAAQACAAUAAAACAAcAAQACAAUAAAABAAcAAQACAAUAAAAAAAcAAQACAAUAAAAAAAYAAQADAAUAAAAAAAUAAQADAAUAAAAAAAQAAQACAAUAAAAAAAMAAQABAAUAAAAAAAIAAQABAAUAAAAAAAEAAQABAAUAAAABAAIAAQABAAUAAAABAAMAAQABAAUAAAABAAQAAQACAAUAAAABAAUAAQADAAUAAAABAAYAAQADAAUAAAACAAUAAQADAAUAAAACAAQAAQACAAUAAAACAAMAAQACAAUAAAACAAIAAQACAAUAAAACAAYAAQADAAUAAAADAAYAAQADAAUAAAADAAUAAQADAAUAAAADAAQAAQACAAUAAAAEAAQAAQADAAUAAAAEAAMAAQADAAUAAAAEAAEAAQADAAUAAAADAAMAAQACAAUAAAAEAAUAAQADAAUAAAAEAAYAAQADAAUAAAAFAAQAAQADAAUAAAAFAAMAAQADAAUAAAAFAAIAAQADAAUAAAAFAAEAAQADAAUAAAAFAAUAAQADAAUAAAAFAAYAAQADAAUAAAAGAAQAAQAFAAUAAAAGAAMAAQAFAAUAAAAGAAIAAQAFAAUAAAAGAAEAAQAFAAUAAAAGAAUAAQAFAAUAAAAGAAYAAQACAAUAAAAHAAQAAQAFAAUAAAAHAAMAAQAFAAUAAAAHAAIAAQAFAAUAAAAHAAEAAQAFAAUAAAAHAAUAAQAFAAUAAAAHAAYAAQANAAkAAAAIAAMAAQAFAAUAAAAIAAIAAQAFAAUAAAAIAAEAAQAFAAUAAAAIAAQAAQAFAAUAAAAIAAUAAQAFAAUAAAAIAAYAAQANAAkAAAAJAAQAAQANAAkAAAAJAAUAAQANAAkAAAAJAAYAAQAJAA4AAAAKAAUAAQAJAA4AAAALAAUAAQAJAA4AAAAMAAEAAQANAAkAAAALAAYAAQAJAA4AAAAMAAYAAQAJAA4AAAAKAAYAAQAJAA4AAAANAAIAAQANAAkAAAANAAMAAQANAAkAAAANAAQAAQAJAA4AAAANAAUAAQAJAA4AAAAMAAUAAQAJAA4AAAANAAYAAQANAAkAAAANAAEAAQANAAkAAAAKAAMAAQANAAkAAAALAAIAAQAQAAkAAAALAAMAAQAJAA4AAAAKAAQAAQANAAkAAAALAAQAAQAJAA4AAAAMAAIAAQANAAkAAAAMAAMAAQAJAA4AAAAMAAQAAQAJAA4AAAAJAAEAAQANAAkAAAAJAAMAAQANAAkAAAAKAAEAAQANAAkAAAALAAEAAQAQAAkAAAAKAAIAAQANAAkAAAAJAAIAAQANAAkAAAA=")
+tile_map_data = PackedByteArray("AAAAAAAAAQABAAUAAAABAAAAAQABAAUAAAABAAEAAQABAAUAAAACAAEAAQACAAUAAAADAAEAAQACAAUAAAADAAIAAQACAAUAAAAEAAIAAQADAAUAAAACAAAAAQACAAUAAAADAAAAAQACAAUAAAAEAAAAAQADAAUAAAAHAAAAAQAFAAUAAAAIAAAAAQAFAAUAAAAJAAAAAQANAAkAAAAKAAAAAQANAAkAAAALAAAAAQAQAAkAAAAMAAAAAQANAAkAAAANAAAAAQANAAkAAAAOAAAAAQANAAkAAAAOAAEAAQANAAkAAAAOAAIAAQANAAkAAAAOAAMAAQANAAkAAAAOAAQAAQANAAkAAAAOAAUAAQANAAkAAAAOAAYAAQANAAkAAAAOAAcAAQANAAkAAAANAAcAAQANAAkAAAAMAAcAAQANAAkAAAALAAcAAQANAAkAAAAKAAcAAQANAAkAAAAJAAcAAQANAAkAAAAIAAcAAQANAAkAAAAHAAcAAQANAAkAAAAGAAcAAQACAAUAAAAFAAcAAQACAAUAAAAEAAcAAQACAAUAAAADAAcAAQACAAUAAAACAAcAAQACAAUAAAABAAcAAQACAAUAAAAAAAcAAQACAAUAAAAAAAYAAQADAAUAAAAAAAUAAQADAAUAAAAAAAQAAQACAAUAAAAAAAMAAQABAAUAAAAAAAIAAQABAAUAAAAAAAEAAQABAAUAAAABAAIAAQABAAUAAAABAAMAAQABAAUAAAABAAQAAQACAAUAAAABAAUAAQADAAUAAAABAAYAAQADAAUAAAACAAUAAQADAAUAAAACAAQAAQACAAUAAAACAAMAAQACAAUAAAACAAIAAQACAAUAAAACAAYAAQADAAUAAAADAAYAAQADAAUAAAADAAUAAQADAAUAAAADAAQAAQACAAUAAAAEAAQAAQADAAUAAAAEAAMAAQADAAUAAAAEAAEAAQADAAUAAAADAAMAAQACAAUAAAAEAAUAAQADAAUAAAAEAAYAAQADAAUAAAAFAAQAAQADAAUAAAAFAAMAAQADAAUAAAAFAAUAAQADAAUAAAAFAAYAAQADAAUAAAAGAAQAAQAFAAUAAAAGAAMAAQAFAAUAAAAGAAUAAQAFAAUAAAAGAAYAAQACAAUAAAAHAAQAAQAFAAUAAAAHAAMAAQAFAAUAAAAHAAIAAQAFAAUAAAAHAAEAAQAFAAUAAAAHAAUAAQAFAAUAAAAHAAYAAQANAAkAAAAIAAMAAQAFAAUAAAAIAAIAAQAFAAUAAAAIAAEAAQAFAAUAAAAIAAQAAQAFAAUAAAAIAAUAAQAFAAUAAAAIAAYAAQANAAkAAAAJAAQAAQANAAkAAAAJAAUAAQANAAkAAAAJAAYAAQAJAA4AAAAKAAUAAQAJAA4AAAALAAUAAQAJAA4AAAAMAAEAAQANAAkAAAALAAYAAQAJAA4AAAAMAAYAAQAJAA4AAAAKAAYAAQAJAA4AAAANAAIAAQANAAkAAAANAAMAAQANAAkAAAANAAQAAQAJAA4AAAANAAUAAQAJAA4AAAAMAAUAAQAJAA4AAAANAAYAAQANAAkAAAANAAEAAQANAAkAAAAKAAMAAQANAAkAAAALAAIAAQAQAAkAAAALAAMAAQAJAA4AAAAKAAQAAQANAAkAAAALAAQAAQAJAA4AAAAMAAIAAQANAAkAAAAMAAMAAQAJAA4AAAAMAAQAAQAJAA4AAAAJAAEAAQANAAkAAAAJAAMAAQANAAkAAAAKAAEAAQANAAkAAAALAAEAAQAQAAkAAAAKAAIAAQANAAkAAAAJAAIAAQANAAkAAAAGAAAAAQAFAAUAAAAGAAEAAQAFAAUAAAAGAAIAAQAFAAUAAAAFAAAAAQADAAUAAAAFAAEAAQADAAUAAAAFAAIAAQADAAUAAAA=")
 tile_set = SubResource("TileSet_orua6")
 
 [node name="Units" type="Node2D" parent="." unique_id=1944434978]
 
 [node name="KnightPlayer" type="CharacterBody2D" parent="Units" unique_id=105759654]
-position = Vector2(183, 53)
+position = Vector2(202, 144)
 script = ExtResource("7_ic0uy")
+unit_name = "Knight"
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/KnightPlayer" unique_id=1604656676]
 texture = ExtResource("6_70uel")
@@ -4680,8 +4681,9 @@ texture = ExtResource("6_70uel")
 shape = SubResource("RectangleShape2D_orua6")
 
 [node name="MagePlayer" type="CharacterBody2D" parent="Units" unique_id=156170159]
-position = Vector2(66, 74)
+position = Vector2(144, 96)
 script = ExtResource("7_ic0uy")
+unit_name = "Mage"
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/MagePlayer" unique_id=1131230014]
 texture = ExtResource("7_hiqwa")
@@ -4690,8 +4692,9 @@ texture = ExtResource("7_hiqwa")
 shape = SubResource("RectangleShape2D_jpyye")
 
 [node name="ArcherPlayer" type="CharacterBody2D" parent="Units" unique_id=992594404]
-position = Vector2(127, 75)
+position = Vector2(205, 97)
 script = ExtResource("7_ic0uy")
+unit_name = "Archer"
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/ArcherPlayer" unique_id=1310960381]
 texture = ExtResource("8_2u3nc")
@@ -4700,11 +4703,119 @@ texture = ExtResource("8_2u3nc")
 shape = SubResource("RectangleShape2D_jpyye")
 
 [node name="RoguePlayer" type="CharacterBody2D" parent="Units" unique_id=1879054097]
-position = Vector2(112, 32)
+position = Vector2(190, 54)
 script = ExtResource("7_ic0uy")
+unit_name = "Rogue"
 
 [node name="Sprite2D" type="Sprite2D" parent="Units/RoguePlayer" unique_id=716728744]
 texture = ExtResource("9_udxuc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Units/RoguePlayer" unique_id=1648131452]
 shape = SubResource("RectangleShape2D_jpyye")
+
+[node name="EnemySlime1" type="CharacterBody2D" parent="Units" unique_id=1239561969]
+position = Vector2(289, 63)
+script = ExtResource("7_ic0uy")
+unit_name = "Slime1"
+is_enemy = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime1" unique_id=1471435804]
+texture = ExtResource("12_k3n1d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime1" unique_id=190592288]
+shape = SubResource("RectangleShape2D_orua6")
+
+[node name="EnemySlime2" type="CharacterBody2D" parent="Units" unique_id=1274454710]
+position = Vector2(283, 108)
+script = ExtResource("7_ic0uy")
+unit_name = "Slime2"
+is_enemy = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime2" unique_id=60946108]
+texture = ExtResource("12_k3n1d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime2" unique_id=1963490999]
+shape = SubResource("RectangleShape2D_orua6")
+
+[node name="EnemySlime3" type="CharacterBody2D" parent="Units" unique_id=214795958]
+position = Vector2(345, 53)
+script = ExtResource("7_ic0uy")
+unit_name = "Slime3"
+is_enemy = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Units/EnemySlime3" unique_id=1364810489]
+texture = ExtResource("12_k3n1d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Units/EnemySlime3" unique_id=166093713]
+shape = SubResource("RectangleShape2D_orua6")
+
+[node name="Cursor" type="ColorRect" parent="." unique_id=1581214240]
+offset_right = 32.0
+offset_bottom = 32.0
+color = Color(1, 1, 0, 0.39215687)
+
+[node name="CombatOverlay" type="CanvasLayer" parent="." unique_id=1944120793]
+visible = false
+
+[node name="Background" type="ColorRect" parent="CombatOverlay" unique_id=1286964980]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2819191, 0.28191912, 0.28191912, 1)
+
+[node name="AttackerSprite" type="TextureRect" parent="CombatOverlay/Background" unique_id=1877295313]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 68.0
+offset_right = 188.0
+offset_bottom = 196.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DefenderSprite" type="TextureRect" parent="CombatOverlay/Background" unique_id=1907856040]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 0
+offset_left = 310.0
+offset_top = 68.0
+offset_right = 438.0
+offset_bottom = 196.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BattleText" type="Label" parent="CombatOverlay/Background" unique_id=196015249]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 216.0
+offset_right = 110.0
+offset_bottom = 239.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1102675318]
+position = Vector2(240, 135)
+
+[node name="GameOverOverlay" type="CanvasLayer" parent="." unique_id=1634351525]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="GameOverOverlay" unique_id=617404357]
+offset_right = 480.0
+offset_bottom = 270.0
+color = Color(0, 0, 0, 0.7058824)
+
+[node name="ResultText" type="Label" parent="GameOverOverlay/ColorRect" unique_id=33574008]
+layout_mode = 0
+offset_left = 166.0
+offset_top = 54.0
+offset_right = 303.0
+offset_bottom = 98.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RestartButton" type="Button" parent="GameOverOverlay/ColorRect" unique_id=1521169016]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 170.0
+offset_right = 273.0
+offset_bottom = 196.0
+text = "Restart"
